@@ -1,0 +1,13 @@
+.git
+.gitignore
+Jenkinsfile
+Containerfile
+.containerignore
+node_modules
+dist
+test
+index.html
+styles.css
+test.html
+*.md
+npm-debug.log*
