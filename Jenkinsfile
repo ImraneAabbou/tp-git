@@ -22,10 +22,8 @@ pipeline {
   }
 
   post {
-    success {
-      archiveArtifacts artifacts: 'dist/**', fingerprint: true
-    }
     always {
+      archiveArtifacts artifacts: 'dist/**', allowEmptyArchive: true, fingerprint: true
       cleanWs()
     }
   }
